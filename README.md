@@ -1,14 +1,44 @@
-# 🌌 Orbit Media Studio
+<div align="center">
 
-[![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js&logoColor=white)](https://nextjs.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![FFmpeg](https://img.shields.io/badge/Media-FFmpeg%20%7C%20yt--dlp-007808?logo=ffmpeg&logoColor=white)](https://ffmpeg.org/)
-[![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
-[![PWA](https://img.shields.io/badge/PWA-Installable-5A0FC8?logo=pwa&logoColor=white)](https://github.com/damsarachethiyaa-dev/orbit-media-studio)
+  <a href="https://github.com/damsarachethiyaa-dev/orbit-media-studio">
+    <img src="public/favicon.svg" width="112" alt="Orbit Media Studio icon" />
+  </a>
 
-> **Created by [Chethiya Rathnasekara](https://github.com/damsarachethiyaa-dev)**  
-> *A Galaxy-inspired media workspace with a responsive web dashboard and installable PWA. Includes automatic source recognition, source-derived video qualities, MP4 downloads, MP3 extraction, batch queues, persistent engine history, and region-based watermark studio.*
+  # Orbit Media Studio
+
+  ### Web App & Installable PWA
+
+  **Paste a link. Process anything.**  
+  *A Galaxy-inspired media workspace — source-derived qualities • MP4 & MP3 • batch queue • watermark studio.*
+
+  <br />
+
+  <p>
+    <a href="https://github.com/damsarachethiyaa-dev/orbit-media-studio"><img src="https://img.shields.io/badge/SOURCE_CODE-GITHUB-7c4dff?style=for-the-badge&labelColor=23272e&logo=github&logoColor=white" alt="SOURCE CODE GITHUB" /></a>
+    &nbsp;
+    <a href="https://damsarachethiyaa-dev.github.io/github-portfolio/#projects"><img src="https://img.shields.io/badge/PORTFOLIO-CASE_STUDY-00e676?style=for-the-badge&labelColor=23272e&logo=googlechrome&logoColor=white" alt="PORTFOLIO CASE STUDY" /></a>
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/NEXT.JS-15-000000?style=for-the-badge&labelColor=23272e&logo=nextdotjs&logoColor=white" alt="NEXT.JS 15" />
+    &nbsp;
+    <img src="https://img.shields.io/badge/TYPESCRIPT-5-3178C6?style=for-the-badge&labelColor=23272e&logo=typescript&logoColor=white" alt="TYPESCRIPT 5" />
+    &nbsp;
+    <img src="https://img.shields.io/badge/MEDIA-FFMPEG_%7C_YT--DLP-007808?style=for-the-badge&labelColor=23272e&logo=ffmpeg&logoColor=white" alt="MEDIA FFMPEG | YT-DLP" />
+    &nbsp;
+    <img src="https://img.shields.io/badge/DOCKER-READY-2496ED?style=for-the-badge&labelColor=23272e&logo=docker&logoColor=white" alt="DOCKER READY" />
+    &nbsp;
+    <img src="https://img.shields.io/badge/PWA-INSTALLABLE-5A0FC8?style=for-the-badge&labelColor=23272e&logo=pwa&logoColor=white" alt="PWA INSTALLABLE" />
+  </p>
+
+  <p>
+    <img src="docs/readme-stats.svg" width="606" alt="11 recognised sources, 192 kbps MP3 extraction, installable PWA" />
+  </p>
+
+
+</div>
+
+<br />
 
 ## Features
 
