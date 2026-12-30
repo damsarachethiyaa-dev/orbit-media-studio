@@ -85,6 +85,8 @@ The app is two separate pieces that talk over HTTP: a website (this Next-style a
 
 ## Run the complete application
 
+[Download the code as a zip](https://github.com/damsarachethiyaa-dev/orbit-media-studio/releases/latest) or clone it.
+
 Requires Node.js 22.13+ and Python 3.10+.
 
 ```powershell
@@ -93,9 +95,9 @@ npm run setup:engine
 npm run dev:full
 ```
 
-Open http://localhost:3000. The companion media engine listens on `127.0.0.1:4318`. Keep it running while processing or downloading. The setup script creates a project-local Python environment and FFmpeg executable; it does not modify system Python packages. In this Codex workspace, the bundled Node 24 executable is at `C:\Users\LEGION\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin\node.exe`; the system Node 20 is too old for the web framework.
+Open http://localhost:3000. The companion media engine listens on `127.0.0.1:4318`. Keep it running while processing or downloading. The setup script creates a project-local Python environment and FFmpeg executable; it does not modify system Python packages.
 
-On this Windows computer, after initial setup, double-click **Start-Orbit.cmd** to run both the website and engine. It selects the bundled compatible Node automatically and permits the private hosted website to connect to the engine. The launch window stays visible so you can stop the app with Ctrl+C.
+On Windows you can double-click **Start-Orbit.cmd** instead. The first time it installs what it needs, then it runs both the website and the engine. The window stays visible so you can stop the app with Ctrl+C. To set your own variables, such as `ORBIT_ALLOWED_ORIGINS`, put them in a git-ignored `local-settings.cmd` beside it.
 
 Engine files are stored in `.media/`, outside source control. Completed downloads persist across restarts. Delete a history entry to remove its exported file. Active jobs become failed after an engine restart. Uploads expire after 24 hours while the engine runs; uploaded files left by an earlier engine instance are cleaned on startup. Finished files are sent to the browser's downloads automatically; turn that off with "Save to device automatically" in Preferences. Only jobs that finish while the page is open save themselves, so reopening the app never re-downloads an existing library. Tapping the save icon prepares the file, then offers Share file and Download file where native sharing is available. Share file uses a fresh tap to open the device's share sheet; available apps and gallery targets depend on the device. Browsers cannot write directly to the photo gallery. Preferences are stored only on this browser, and API keys only for this browser session.
 
@@ -128,7 +130,7 @@ Use a server/container capable of running FFmpeg, with sufficient disk space and
 | `ORBIT_FFMPEG`          | Optional FFmpeg executable override.                                                                                                                                                                                                                                     |
 | `ORBIT_COOKIES_FILE`    | Optional path to a Netscape-format `cookies.txt` (e.g. exported from your browser) used for sources that require a logged-in session, on supported platforms. Keep this file private; it is never read or transmitted by anything other than yt-dlp on your own machine. |
 
-Example allowed origin for this project: `https://orbit-media-studio.chethiya-730.chatgpt.site`. Never put API keys in source files. Store engine data on a persistent volume. This engine is designed for one personal workspace; a public multiuser product also needs separate user accounts, per-user storage/queues, distributed job processing, quotas, cleanup policies, and operational monitoring.
+Example allowed origin: `https://orbit.example.com`. Never put API keys in source files. Store engine data on a persistent volume. This engine is designed for one personal workspace; a public multiuser product also needs separate user accounts, per-user storage/queues, distributed job processing, quotas, cleanup policies, and operational monitoring.
 
 ### Deploying the engine to a VPS (e.g. Hetzner CX32)
 

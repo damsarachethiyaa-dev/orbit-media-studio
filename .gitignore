@@ -44,3 +44,5 @@ next-env.d.ts
 cookies.txt
 
 /.secrets/
+local-settings.cmd
+/.claude/
